@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PS4 Host Test - jb.html</title>
+  <style>
+    body {
+      background: #0b0f17;
+      color: #e6edf3;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px 16px;
+    }
+    .box {
+      max-width: 520px;
+      margin: 0 auto;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      padding: 28px;
+    }
+    button {
+      background: #1f6feb;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 12px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 16px;
+    }
+    #status {
+      margin-top: 18px;
+      color: #58a6ff;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>PS4 Host Test Səhifəsi</h1>
+    <p>Bu fayl GitHub Pages ünvanının işlədiyini yoxlamaq üçündür.</p>
+    <button onclick="testHost()">Testi İşə Sal</button>
+    <div id="status">Gözləmədə...</div>
+  </div>
+
+  <script>
+    function testHost() {
+      const el = document.getElementById("status");
+      el.textContent = "Host aktivdir! User-Agent: " + navigator.userAgent;
+    }
+  </script>
+</body>
+</html>
